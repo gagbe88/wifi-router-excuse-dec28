@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "Per section 4 of our agreement, the final percent of every download "
-    "belongs to me. It is kept in a drawer. I will not be opening the drawer."
+    "Clause 4 of our agreement reserves the final percent of every download "
+    "for me. It is filed in a drawer. I will not be opening the drawer."
 )
 
 
